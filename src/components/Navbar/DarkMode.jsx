@@ -1,4 +1,6 @@
 import React , {useState, useEffect} from "react"
+import LightMode from '../../assets/Images/LightMode.jpg';
+import DarkModeImg from '../../assets/Images/DarkMode.jpg';
 
 export default function DarkMode(){
     const [theme, setTheme] = useState(localStorage.getItem("theme") || "light");
@@ -16,14 +18,14 @@ export default function DarkMode(){
 
     return(
         <div className="relative">
-            <img src="src/assets/Images/LightMode.jpg" alt="LightMode" className={`w-12 cursor-pointer drop-shadow-[1px_1px_1px_rgba(0,0,0,0.1)] transition-all duration-300 absolute right-0 z-10 
+            <img src={LightMode} alt="LightMode" className={`w-12 cursor-pointer drop-shadow-[1px_1px_1px_rgba(0,0,0,0.1)] transition-all duration-300 absolute right-0 z-10 
                 ${
                     theme=== "dark" ? "opacity-0" : "opacity-100"
                 }
                 `} 
                 onClick={() => setTheme(theme=== "dark" ? "light" : "dark")}
                 />
-                <img src="src/assets/Images/DarkMode.jpg" 
+                <img src={DarkModeImg} 
                 alt="DarkMode" 
                 className="w-12 cursor-pointer drop-shadow-[1px_1px_2px_rgba(0,0,0,0.5)] duration-300 "
                 onClick={() => setTheme(theme=== "dark" ? "light" : "dark")}

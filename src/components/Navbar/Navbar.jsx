@@ -1,6 +1,7 @@
 import React from 'react'
 import { FaCaretDown } from "react-icons/fa";
 import { FaCartShopping } from 'react-icons/fa6';
+import Book_Logo from '../../assets/Images/book_logo.jpeg';
 import DarkMode from './DarkMode';
 
 export default function Navbar( {handleOrderPopup}){
@@ -44,7 +45,7 @@ export default function Navbar( {handleOrderPopup}){
             <div>
                 <a href="#"
                 className='font-bold text-2xl sm:text-3xl flex gap-2'>
-                    <img src="src/assets/Images/book_logo.jpeg"
+                    <img src={Book_Logo}
                      alt="book logo"
                      className='w-10' />
                             Books
